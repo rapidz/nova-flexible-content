@@ -9,8 +9,9 @@
         "production": "mix --production"
     },
     "devDependencies": {
-        "laravel-nova": "^1.0",
+        "@inertiajs/inertia": "^0.11.0",
         "@vue/compiler-sfc": "^3.2.22",
+        "form-backend-validation": "^2.3.3",
         "laravel-mix": "^6.0.41",
         "postcss": "^8.2",
         "resolve-url-loader": "^3.1.2",
@@ -18,6 +19,7 @@
         "sass-loader": "10.*",
         "vue-loader": "^16.8.3",
         "@vue/babel-plugin-jsx": "^1.1.1",
-        "@vueform/multiselect": "^2.3.3"
+        "@vueform/multiselect": "^2.3.3",
+        "vuex": "^4.0.2"
     }
 }
