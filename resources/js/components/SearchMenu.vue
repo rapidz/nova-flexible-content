@@ -108,4 +108,8 @@
     }
 </script>
 
-<style src="@vueform/multiselect/themes/default.css"></style>
+<style lang="scss" scoped>
+    ::v-deep .flexible-search-menu-multiselect {
+        @import "./../../../node_modules/@vueform/multiselect/themes/default.scss";
+    }
+</style>
